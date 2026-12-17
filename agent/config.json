@@ -1,0 +1,15 @@
+{
+  "providers": {
+    "deepseek": { "base_url": "https://api.deepseek.com/v1", "model": "deepseek-chat", "key_env": "DEEPSEEK_API_KEY" },
+    "glm":      { "base_url": "https://api.z.ai/api/paas/v4", "model": "glm-4.5", "key_env": "GLM_API_KEY" },
+    "openai":   { "base_url": "https://api.openai.com/v1", "model": "gpt-5.4", "key_env": "OPENAI_API_KEY" },
+    "claude":   { "base_url": "https://api.anthropic.com/v1", "model": "claude-sonnet-4-20250514", "key_env": "ANTHROPIC_API_KEY" },
+    "ollama":   { "base_url": "http://localhost:11434/v1", "model": "qwen3.6", "key_env": "" }
+  },
+  "default_provider": "deepseek",
+  "presets": {
+    "print":  { "ops": { "fill_holes": -1, "fix_normals": true, "remove_degenerate": true, "remove_duplicates": true, "decimate_target": 300000 }, "orient": true,  "label": "3D Print" },
+    "render": { "ops": { "smooth": 3, "fix_normals": true, "remove_duplicates": true }, "orient": false, "label": "Render" },
+    "cad":    { "ops": { "fill_holes": -1, "fix_normals": true, "remove_degenerate": true, "remove_duplicates": true }, "orient": false, "label": "CAD / STEP" }
+  }
+}

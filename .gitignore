@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# .NET build artifacts
+plugin/bin/
+plugin/obj/
+
+# OS
+.DS_Store
+Thumbs.db
